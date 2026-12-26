@@ -1,10 +1,10 @@
 {
     "id": "org.kde.KStyle.Adwaita",
-    "branch": "6.11",
+    "branch": "6.12",
     "runtime": "org.kde.Platform",
     "build-extension": true,
     "sdk": "org.kde.Sdk",
-    "runtime-version": "6.11",
+    "runtime-version": "6.12",
     "separate-locales": false,
     "modules": [
         {
@@ -19,7 +19,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/FedoraQt/adwaita-qt.git",
-                    "tag": "1.4.2"
+                    "tag": "1.4.2",
+                    "commit": "07859143fd733cfefae687f6967795c7f50d4ca8"
                 }
             ]
         },
